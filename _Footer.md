@@ -2,7 +2,7 @@
 
 # Abstract
 
-*Goaling Ball* is a goal manager service that helps people to achieve long-term goals. To prevent them from fading away as daydreams, it should first be translated into real life plans. That’s why we first make the users split the big objectives into small solid tasks. They will be able to view what steps they should take next, and strike them out as they make progress.
+*Goaling Ball* is a goal manager service that helps people to achieve long-term goals. To prevent them from fading away as daydreams, it should first be translated into real-life plans. That’s why we first make the users split the big objectives into small solid tasks. They will be able to view what steps they should take next, and strike them out as they make progress.
 
 Still, they can easily lose their enthusiasm: giving life to the goal is one thing, and keeping it alive is another. We will provide a detailed analysis of how people are keeping up with their plans, let them browse their past goal histories to gain confidence, and compare their performance to other users who share similar goals.
 
@@ -15,35 +15,20 @@ The *Goaling Ball's* target customers are high achievers, who are passionate abo
 ### Needs
 
 1. They gain pleasure from their past achievements and they are enthusiastic to achieve more in the future.
-2. They are driven to explore new challenges, and want to get insights on their next steps.
-3. They are seeking social approval of their achievements.
-4. They want to increase their influence on others and help them achieve more.
-5. They want to find a community of people with similar goals, and feel that they are making progress together
-6. Some people love to keep journals. They want to document their daily lives, and look back to their past records.
+2. Some people love to keep journals. They want to document their daily lives and look back to their past records.
+3. They are driven to explore new challenges and want to get insights on their next steps.
+4. They want to find a community of people with similar goals, and feel that they are making progress together
 
 ### Pain Points
 
-1. Lack of community - They feel lonely and isolated.
-2. Lack of data visualization - They have no clear idea about their progresses
-3. Lack of integration - Data is spread and not in one place 
-4. Not user-friendly UI - Inconvenience, bad user experiences
-5. Weak archiving system of past achievements - lacks visualization and organization
+1. Lack of integration - Data is spread and not in one place
+2. Weak archiving system of past achievements - lacks visualization and organization
+3. Lack of data visualization - They have no clear idea about their progress
+4. Lack of guidance and inspiration - They have little idea on what to do next.
+5. Not user-friendly UI - Inconvenience, bad user experiences
 
 # Competitive Landscape
-
-Features  | Todoist | Timeblocks | Moleskine Journey | Remente | Fabulous | Goaling Ball |
-|----|----|----|----|----|----|----|
-| Focus on Goals | X | X | O | O | O | O |
-| Repetitive Tasks (Habits) | O | O | O | X | X | O |
-| Habit Statistics | X | O | X | X | O | O |
-| Categorize Tasks | O | X | O | O | O | O |
-| Set Priority | O | X | X | X | X | O |
-| Goal Achievement Statistics | O | X | X | O | O | O |
-| Past Tasks Organization | O | X | X | O | O | O |
-| Examples / Guidance | X | X | X | O | O | O |
-| Recommendations | X | X | X | O | O | O |
-| User Community | X | X | X | X | X | O |
-| Photos & Comments | O | O | O | X | X | O |
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c27b3852-c117-49a2-8d91-30944ffa8196/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201217T133335Z&X-Amz-Expires=86400&X-Amz-Signature=b9cb51e5d1d9df9b5fcf0097432c2fde902d5a183cd0a505e85e255e54c5db45&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
 # Glossary
 
@@ -92,8 +77,8 @@ Features  | Todoist | Timeblocks | Moleskine Journey | Remente | Fabulous | Goal
     - WHEN the user clicks on **add-goal** button, THEN the user is redirected to **create-goal** page.
     - WHEN the user clicks **confirm-goal** button, THEN the user is redirected to main page. The main page contains the newly added goal.
     - WHEN the user clicks add-task button, THEN the user sees create-task popup.
-    - WHEN the user puts **task-name**, **task-time-recursion**, **task-importance** input and cilcks on the **confirm-task** button, THEN the user is redirected to main-page with newly added task.
-    - WHEN the user clicks **delete-goal** button, THEN the goal is gone with an confirm message of "When goal is deleted, all the data would be gone. Is it OK?"
+    - WHEN the user puts **task-name**, **task-time-recursion**, **task-importance** input and clicks on the **confirm-task** button, THEN the user is redirected to main-page with the newly added task.
+    - WHEN the user clicks **delete-goal** button, THEN the goal is gone with a confirm message of "When goal is deleted, all the data would be gone. Is it OK?"
     - WHEN the user clicks **edit-goal** button, THEN the user is redirected to edit-goal page.
 
 - Exceptional Case:
