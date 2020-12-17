@@ -30,6 +30,12 @@ The *Goaling Ball's* target customers are high achievers, who are passionate abo
 # Competitive Landscape
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c27b3852-c117-49a2-8d91-30944ffa8196/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201217T133335Z&X-Amz-Expires=86400&X-Amz-Signature=b9cb51e5d1d9df9b5fcf0097432c2fde902d5a183cd0a505e85e255e54c5db45&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
+The existing services could be roughly classified into two groups. 
+
+1) The scheduler, which focuses on managing tasks and schedules. *Todoist* and *Timeblocks* are a more classic form which takes the role of the traditional planners. These simple to-do lists have evolved to include photo recording features, but still view each items as separate tasks instead of organizing them under goals. *Moleskine Journey* is closer to a diary rather than a planner, and provide a more aesthetic experience with the entries. However, it is relatively weaker with the task managing itself. All of them lack any guidance or inspiration, and it is entirely up to the user to come up with any plans.
+
+2) The course provider, which focuses on giving guidance on how to reach certain goals. These are rather uncommon, and they choose to target the people more passionate about self-improvement. Fabulous is more straightforward, which suggests programs that consist of reading materials and small tasks all set in an already established schedule. *Remente* assures more freedom on creating goals and plans, but still have restrictions and inconveniences with the planning features. Both of them do not provide enough system to keep records apart from simple did and did-nots.
+
 # Glossary
 
 - Goal: A **goal** is a large, often long-term objective set by a user, which will contain related tasks and a due date. This goal will be the basic unit to evaluate the user's achievements.
